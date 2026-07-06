@@ -1,0 +1,4058 @@
+[
+  {
+    "id": "rec_001",
+    "title": "Salmon and Spinach Bowl with Quinoa",
+    "description": "A delicious and healthy budget meals meal featuring salmon and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Salmon",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 307,
+    "protein": 26,
+    "carbs": 31,
+    "fat": 11,
+    "prep_time": 11,
+    "cook_time": 16,
+    "difficulty": "medium",
+    "diet_tags": [
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_002",
+    "title": "Tofu and Bell Peppers Bowl with Sweet Potato",
+    "description": "A delicious and healthy budget meals meal featuring tofu and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 314,
+    "protein": 27,
+    "carbs": 32,
+    "fat": 12,
+    "prep_time": 12,
+    "cook_time": 17,
+    "difficulty": "easy",
+    "diet_tags": [
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_003",
+    "title": "Black Beans and Asparagus Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy budget meals meal featuring black beans and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 321,
+    "protein": 28,
+    "carbs": 33,
+    "fat": 13,
+    "prep_time": 13,
+    "cook_time": 18,
+    "difficulty": "medium",
+    "diet_tags": [
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_004",
+    "title": "Lentils and Kale Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy budget meals meal featuring lentils and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 328,
+    "protein": 29,
+    "carbs": 34,
+    "fat": 14,
+    "prep_time": 14,
+    "cook_time": 19,
+    "difficulty": "easy",
+    "diet_tags": [
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_005",
+    "title": "Lentils and Carrots Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy vegan, vegetarian, budget meals meal featuring lentils and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 335,
+    "protein": 20,
+    "carbs": 35,
+    "fat": 15,
+    "prep_time": 15,
+    "cook_time": 20,
+    "difficulty": "medium",
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_006",
+    "title": "Eggs and Cherry Tomatoes Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy keto, high protein, budget meals meal featuring eggs and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Eggs",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 342,
+    "protein": 31,
+    "carbs": 11,
+    "fat": 16,
+    "prep_time": 16,
+    "cook_time": 21,
+    "difficulty": "easy",
+    "diet_tags": [
+      "keto",
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_007",
+    "title": "Greek Yogurt and Broccoli Bowl with Quinoa",
+    "description": "A delicious and healthy high protein, budget meals meal featuring greek yogurt and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Greek Yogurt",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 349,
+    "protein": 32,
+    "carbs": 37,
+    "fat": 17,
+    "prep_time": 17,
+    "cook_time": 22,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_008",
+    "title": "Chicken Breast and Spinach Bowl with Sweet Potato",
+    "description": "A delicious and healthy high protein, budget meals meal featuring chicken breast and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Chicken Breast",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 356,
+    "protein": 33,
+    "carbs": 38,
+    "fat": 18,
+    "prep_time": 18,
+    "cook_time": 23,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_009",
+    "title": "Salmon and Bell Peppers Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy high protein, budget meals meal featuring salmon and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Salmon",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 363,
+    "protein": 34,
+    "carbs": 39,
+    "fat": 19,
+    "prep_time": 19,
+    "cook_time": 24,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_010",
+    "title": "Black Beans and Asparagus Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy vegan, vegetarian, budget meals meal featuring black beans and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 370,
+    "protein": 25,
+    "carbs": 40,
+    "fat": 20,
+    "prep_time": 20,
+    "cook_time": 25,
+    "difficulty": "easy",
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_011",
+    "title": "Black Beans and Kale Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy high protein, budget meals meal featuring black beans and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 377,
+    "protein": 36,
+    "carbs": 41,
+    "fat": 21,
+    "prep_time": 21,
+    "cook_time": 26,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_012",
+    "title": "Lentils and Carrots Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy keto, high protein, budget meals meal featuring lentils and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 384,
+    "protein": 37,
+    "carbs": 7,
+    "fat": 22,
+    "prep_time": 22,
+    "cook_time": 27,
+    "difficulty": "easy",
+    "diet_tags": [
+      "keto",
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_013",
+    "title": "Ground Turkey and Cherry Tomatoes Bowl with Quinoa",
+    "description": "A delicious and healthy high protein, budget meals meal featuring ground turkey and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Ground Turkey",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 391,
+    "protein": 38,
+    "carbs": 43,
+    "fat": 23,
+    "prep_time": 23,
+    "cook_time": 28,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_014",
+    "title": "Eggs and Broccoli Bowl with Sweet Potato",
+    "description": "A delicious and healthy high protein, budget meals meal featuring eggs and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Eggs",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 398,
+    "protein": 39,
+    "carbs": 44,
+    "fat": 24,
+    "prep_time": 24,
+    "cook_time": 29,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_015",
+    "title": "Tofu and Spinach Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy vegan, vegetarian meal featuring tofu and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 405,
+    "protein": 15,
+    "carbs": 45,
+    "fat": 25,
+    "prep_time": 25,
+    "cook_time": 30,
+    "difficulty": "medium",
+    "diet_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_016",
+    "title": "Chicken Breast and Bell Peppers Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy high protein meal featuring chicken breast and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Chicken Breast",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 412,
+    "protein": 41,
+    "carbs": 46,
+    "fat": 26,
+    "prep_time": 26,
+    "cook_time": 31,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_017",
+    "title": "Salmon and Asparagus Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy high protein meal featuring salmon and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Salmon",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 419,
+    "protein": 42,
+    "carbs": 47,
+    "fat": 27,
+    "prep_time": 27,
+    "cook_time": 32,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_018",
+    "title": "Tofu and Kale Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy keto, high protein meal featuring tofu and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 426,
+    "protein": 43,
+    "carbs": 13,
+    "fat": 28,
+    "prep_time": 28,
+    "cook_time": 33,
+    "difficulty": "easy",
+    "diet_tags": [
+      "keto",
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_019",
+    "title": "Black Beans and Carrots Bowl with Quinoa",
+    "description": "A delicious and healthy high protein meal featuring black beans and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 433,
+    "protein": 44,
+    "carbs": 49,
+    "fat": 29,
+    "prep_time": 29,
+    "cook_time": 34,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_020",
+    "title": "Lentils and Cherry Tomatoes Bowl with Sweet Potato",
+    "description": "A delicious and healthy vegan, vegetarian meal featuring lentils and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 440,
+    "protein": 20,
+    "carbs": 50,
+    "fat": 10,
+    "prep_time": 10,
+    "cook_time": 35,
+    "difficulty": "easy",
+    "diet_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_021",
+    "title": "Ground Turkey and Broccoli Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy high protein meal featuring ground turkey and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Ground Turkey",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 447,
+    "protein": 46,
+    "carbs": 51,
+    "fat": 11,
+    "prep_time": 11,
+    "cook_time": 36,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_022",
+    "title": "Eggs and Spinach Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy high protein meal featuring eggs and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Eggs",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 454,
+    "protein": 47,
+    "carbs": 52,
+    "fat": 12,
+    "prep_time": 12,
+    "cook_time": 37,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_023",
+    "title": "Greek Yogurt and Bell Peppers Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy high protein meal featuring greek yogurt and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Greek Yogurt",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 461,
+    "protein": 48,
+    "carbs": 53,
+    "fat": 13,
+    "prep_time": 13,
+    "cook_time": 38,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_024",
+    "title": "Chicken Breast and Asparagus Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy keto, high protein meal featuring chicken breast and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Chicken Breast",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 468,
+    "protein": 49,
+    "carbs": 9,
+    "fat": 14,
+    "prep_time": 14,
+    "cook_time": 39,
+    "difficulty": "easy",
+    "diet_tags": [
+      "keto",
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_025",
+    "title": "Black Beans and Kale Bowl with Quinoa",
+    "description": "A delicious and healthy vegan, vegetarian meal featuring black beans and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 475,
+    "protein": 25,
+    "carbs": 55,
+    "fat": 15,
+    "prep_time": 15,
+    "cook_time": 40,
+    "difficulty": "medium",
+    "diet_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_026",
+    "title": "Tofu and Carrots Bowl with Sweet Potato",
+    "description": "A delicious and healthy high protein meal featuring tofu and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 482,
+    "protein": 51,
+    "carbs": 56,
+    "fat": 16,
+    "prep_time": 16,
+    "cook_time": 41,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_027",
+    "title": "Black Beans and Cherry Tomatoes Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy high protein meal featuring black beans and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 489,
+    "protein": 52,
+    "carbs": 57,
+    "fat": 17,
+    "prep_time": 17,
+    "cook_time": 42,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_028",
+    "title": "Lentils and Broccoli Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy high protein meal featuring lentils and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 496,
+    "protein": 53,
+    "carbs": 58,
+    "fat": 18,
+    "prep_time": 18,
+    "cook_time": 43,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_029",
+    "title": "Ground Turkey and Spinach Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy high protein meal featuring ground turkey and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Ground Turkey",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 503,
+    "protein": 54,
+    "carbs": 59,
+    "fat": 19,
+    "prep_time": 19,
+    "cook_time": 44,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_030",
+    "title": "Tofu and Bell Peppers Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy vegan, vegetarian, keto meal featuring tofu and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 510,
+    "protein": 15,
+    "carbs": 5,
+    "fat": 20,
+    "prep_time": 20,
+    "cook_time": 15,
+    "difficulty": "easy",
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "keto"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_031",
+    "title": "Greek Yogurt and Asparagus Bowl with Quinoa",
+    "description": "A delicious and healthy  meal featuring greek yogurt and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Greek Yogurt",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 517,
+    "protein": 26,
+    "carbs": 61,
+    "fat": 21,
+    "prep_time": 21,
+    "cook_time": 16,
+    "difficulty": "medium",
+    "diet_tags": [
+      "general healthy eating"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_032",
+    "title": "Chicken Breast and Kale Bowl with Sweet Potato",
+    "description": "A delicious and healthy  meal featuring chicken breast and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Chicken Breast",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 524,
+    "protein": 27,
+    "carbs": 62,
+    "fat": 22,
+    "prep_time": 22,
+    "cook_time": 17,
+    "difficulty": "easy",
+    "diet_tags": [
+      "general healthy eating"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_033",
+    "title": "Salmon and Carrots Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy  meal featuring salmon and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Salmon",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 531,
+    "protein": 28,
+    "carbs": 63,
+    "fat": 23,
+    "prep_time": 23,
+    "cook_time": 18,
+    "difficulty": "medium",
+    "diet_tags": [
+      "general healthy eating"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_034",
+    "title": "Tofu and Cherry Tomatoes Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy  meal featuring tofu and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 538,
+    "protein": 29,
+    "carbs": 64,
+    "fat": 24,
+    "prep_time": 24,
+    "cook_time": 19,
+    "difficulty": "easy",
+    "diet_tags": [
+      "general healthy eating"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_035",
+    "title": "Lentils and Broccoli Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy vegan, vegetarian meal featuring lentils and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 545,
+    "protein": 20,
+    "carbs": 65,
+    "fat": 25,
+    "prep_time": 25,
+    "cook_time": 20,
+    "difficulty": "medium",
+    "diet_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_036",
+    "title": "Lentils and Spinach Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy keto, high protein meal featuring lentils and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 552,
+    "protein": 31,
+    "carbs": 11,
+    "fat": 26,
+    "prep_time": 26,
+    "cook_time": 21,
+    "difficulty": "easy",
+    "diet_tags": [
+      "keto",
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_037",
+    "title": "Ground Turkey and Bell Peppers Bowl with Quinoa",
+    "description": "A delicious and healthy high protein meal featuring ground turkey and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Ground Turkey",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 559,
+    "protein": 32,
+    "carbs": 67,
+    "fat": 27,
+    "prep_time": 27,
+    "cook_time": 22,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_038",
+    "title": "Eggs and Asparagus Bowl with Sweet Potato",
+    "description": "A delicious and healthy high protein meal featuring eggs and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Eggs",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 566,
+    "protein": 33,
+    "carbs": 68,
+    "fat": 28,
+    "prep_time": 28,
+    "cook_time": 23,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_039",
+    "title": "Greek Yogurt and Kale Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy high protein meal featuring greek yogurt and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Greek Yogurt",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 573,
+    "protein": 34,
+    "carbs": 69,
+    "fat": 29,
+    "prep_time": 29,
+    "cook_time": 24,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_040",
+    "title": "Black Beans and Carrots Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy vegan, vegetarian meal featuring black beans and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 580,
+    "protein": 25,
+    "carbs": 30,
+    "fat": 10,
+    "prep_time": 10,
+    "cook_time": 25,
+    "difficulty": "easy",
+    "diet_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_041",
+    "title": "Salmon and Cherry Tomatoes Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy high protein meal featuring salmon and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Salmon",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 587,
+    "protein": 36,
+    "carbs": 31,
+    "fat": 11,
+    "prep_time": 11,
+    "cook_time": 26,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_042",
+    "title": "Tofu and Broccoli Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy keto, high protein meal featuring tofu and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 594,
+    "protein": 37,
+    "carbs": 7,
+    "fat": 12,
+    "prep_time": 12,
+    "cook_time": 27,
+    "difficulty": "easy",
+    "diet_tags": [
+      "keto",
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_043",
+    "title": "Black Beans and Spinach Bowl with Quinoa",
+    "description": "A delicious and healthy high protein meal featuring black beans and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 601,
+    "protein": 38,
+    "carbs": 33,
+    "fat": 13,
+    "prep_time": 13,
+    "cook_time": 28,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_044",
+    "title": "Lentils and Bell Peppers Bowl with Sweet Potato",
+    "description": "A delicious and healthy high protein meal featuring lentils and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 608,
+    "protein": 39,
+    "carbs": 34,
+    "fat": 14,
+    "prep_time": 14,
+    "cook_time": 29,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_045",
+    "title": "Tofu and Asparagus Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy vegan, vegetarian meal featuring tofu and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 615,
+    "protein": 15,
+    "carbs": 35,
+    "fat": 15,
+    "prep_time": 15,
+    "cook_time": 30,
+    "difficulty": "medium",
+    "diet_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_046",
+    "title": "Eggs and Kale Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy high protein meal featuring eggs and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Eggs",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 622,
+    "protein": 41,
+    "carbs": 36,
+    "fat": 16,
+    "prep_time": 16,
+    "cook_time": 31,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_047",
+    "title": "Greek Yogurt and Carrots Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy high protein meal featuring greek yogurt and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Greek Yogurt",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 629,
+    "protein": 42,
+    "carbs": 37,
+    "fat": 17,
+    "prep_time": 17,
+    "cook_time": 32,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_048",
+    "title": "Chicken Breast and Cherry Tomatoes Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy keto, high protein meal featuring chicken breast and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Chicken Breast",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 636,
+    "protein": 43,
+    "carbs": 13,
+    "fat": 18,
+    "prep_time": 18,
+    "cook_time": 33,
+    "difficulty": "easy",
+    "diet_tags": [
+      "keto",
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_049",
+    "title": "Salmon and Broccoli Bowl with Quinoa",
+    "description": "A delicious and healthy high protein meal featuring salmon and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Salmon",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 643,
+    "protein": 44,
+    "carbs": 39,
+    "fat": 19,
+    "prep_time": 19,
+    "cook_time": 34,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_050",
+    "title": "Lentils and Spinach Bowl with Sweet Potato",
+    "description": "A delicious and healthy vegan, vegetarian meal featuring lentils and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 650,
+    "protein": 20,
+    "carbs": 40,
+    "fat": 20,
+    "prep_time": 20,
+    "cook_time": 35,
+    "difficulty": "easy",
+    "diet_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_051",
+    "title": "Black Beans and Bell Peppers Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy high protein meal featuring black beans and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 657,
+    "protein": 46,
+    "carbs": 41,
+    "fat": 21,
+    "prep_time": 21,
+    "cook_time": 36,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_052",
+    "title": "Lentils and Asparagus Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy high protein meal featuring lentils and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 664,
+    "protein": 47,
+    "carbs": 42,
+    "fat": 22,
+    "prep_time": 22,
+    "cook_time": 37,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_053",
+    "title": "Ground Turkey and Kale Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy high protein meal featuring ground turkey and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Ground Turkey",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 671,
+    "protein": 48,
+    "carbs": 43,
+    "fat": 23,
+    "prep_time": 23,
+    "cook_time": 38,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_054",
+    "title": "Eggs and Carrots Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy keto, high protein meal featuring eggs and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Eggs",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 678,
+    "protein": 49,
+    "carbs": 9,
+    "fat": 24,
+    "prep_time": 24,
+    "cook_time": 39,
+    "difficulty": "easy",
+    "diet_tags": [
+      "keto",
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_055",
+    "title": "Black Beans and Cherry Tomatoes Bowl with Quinoa",
+    "description": "A delicious and healthy vegan, vegetarian meal featuring black beans and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 685,
+    "protein": 25,
+    "carbs": 45,
+    "fat": 25,
+    "prep_time": 25,
+    "cook_time": 40,
+    "difficulty": "medium",
+    "diet_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_056",
+    "title": "Chicken Breast and Broccoli Bowl with Sweet Potato",
+    "description": "A delicious and healthy high protein meal featuring chicken breast and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Chicken Breast",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 692,
+    "protein": 51,
+    "carbs": 46,
+    "fat": 26,
+    "prep_time": 26,
+    "cook_time": 41,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_057",
+    "title": "Salmon and Spinach Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy high protein meal featuring salmon and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Salmon",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 699,
+    "protein": 52,
+    "carbs": 47,
+    "fat": 27,
+    "prep_time": 27,
+    "cook_time": 42,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_058",
+    "title": "Tofu and Bell Peppers Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy high protein, budget meals meal featuring tofu and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 306,
+    "protein": 53,
+    "carbs": 48,
+    "fat": 28,
+    "prep_time": 28,
+    "cook_time": 43,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_059",
+    "title": "Black Beans and Asparagus Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy high protein, budget meals meal featuring black beans and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 313,
+    "protein": 54,
+    "carbs": 49,
+    "fat": 29,
+    "prep_time": 29,
+    "cook_time": 44,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_060",
+    "title": "Tofu and Kale Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy vegan, vegetarian, keto, budget meals meal featuring tofu and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 320,
+    "protein": 15,
+    "carbs": 5,
+    "fat": 10,
+    "prep_time": 10,
+    "cook_time": 15,
+    "difficulty": "easy",
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "keto",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_061",
+    "title": "Ground Turkey and Carrots Bowl with Quinoa",
+    "description": "A delicious and healthy budget meals meal featuring ground turkey and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Ground Turkey",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 327,
+    "protein": 26,
+    "carbs": 51,
+    "fat": 11,
+    "prep_time": 11,
+    "cook_time": 16,
+    "difficulty": "medium",
+    "diet_tags": [
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_062",
+    "title": "Eggs and Cherry Tomatoes Bowl with Sweet Potato",
+    "description": "A delicious and healthy budget meals meal featuring eggs and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Eggs",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 334,
+    "protein": 27,
+    "carbs": 52,
+    "fat": 12,
+    "prep_time": 12,
+    "cook_time": 17,
+    "difficulty": "easy",
+    "diet_tags": [
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_063",
+    "title": "Greek Yogurt and Broccoli Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy budget meals meal featuring greek yogurt and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Greek Yogurt",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 341,
+    "protein": 28,
+    "carbs": 53,
+    "fat": 13,
+    "prep_time": 13,
+    "cook_time": 18,
+    "difficulty": "medium",
+    "diet_tags": [
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_064",
+    "title": "Chicken Breast and Spinach Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy budget meals meal featuring chicken breast and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Chicken Breast",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 348,
+    "protein": 29,
+    "carbs": 54,
+    "fat": 14,
+    "prep_time": 14,
+    "cook_time": 19,
+    "difficulty": "easy",
+    "diet_tags": [
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_065",
+    "title": "Lentils and Bell Peppers Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy vegan, vegetarian, budget meals meal featuring lentils and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 355,
+    "protein": 20,
+    "carbs": 55,
+    "fat": 15,
+    "prep_time": 15,
+    "cook_time": 20,
+    "difficulty": "medium",
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_066",
+    "title": "Tofu and Asparagus Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy keto, high protein, budget meals meal featuring tofu and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 362,
+    "protein": 31,
+    "carbs": 11,
+    "fat": 16,
+    "prep_time": 16,
+    "cook_time": 21,
+    "difficulty": "easy",
+    "diet_tags": [
+      "keto",
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_067",
+    "title": "Black Beans and Kale Bowl with Quinoa",
+    "description": "A delicious and healthy high protein, budget meals meal featuring black beans and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 369,
+    "protein": 32,
+    "carbs": 57,
+    "fat": 17,
+    "prep_time": 17,
+    "cook_time": 22,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_068",
+    "title": "Lentils and Carrots Bowl with Sweet Potato",
+    "description": "A delicious and healthy high protein, budget meals meal featuring lentils and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 376,
+    "protein": 33,
+    "carbs": 58,
+    "fat": 18,
+    "prep_time": 18,
+    "cook_time": 23,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_069",
+    "title": "Ground Turkey and Cherry Tomatoes Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy high protein, budget meals meal featuring ground turkey and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Ground Turkey",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 383,
+    "protein": 34,
+    "carbs": 59,
+    "fat": 19,
+    "prep_time": 19,
+    "cook_time": 24,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_070",
+    "title": "Black Beans and Broccoli Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy vegan, vegetarian, budget meals meal featuring black beans and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 390,
+    "protein": 25,
+    "carbs": 60,
+    "fat": 20,
+    "prep_time": 20,
+    "cook_time": 25,
+    "difficulty": "easy",
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_071",
+    "title": "Greek Yogurt and Spinach Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy high protein, budget meals meal featuring greek yogurt and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Greek Yogurt",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 397,
+    "protein": 36,
+    "carbs": 61,
+    "fat": 21,
+    "prep_time": 21,
+    "cook_time": 26,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein",
+      "budget meals"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_072",
+    "title": "Chicken Breast and Bell Peppers Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy keto, high protein meal featuring chicken breast and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Chicken Breast",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 404,
+    "protein": 37,
+    "carbs": 7,
+    "fat": 22,
+    "prep_time": 22,
+    "cook_time": 27,
+    "difficulty": "easy",
+    "diet_tags": [
+      "keto",
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_073",
+    "title": "Salmon and Asparagus Bowl with Quinoa",
+    "description": "A delicious and healthy high protein meal featuring salmon and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Salmon",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 411,
+    "protein": 38,
+    "carbs": 63,
+    "fat": 23,
+    "prep_time": 23,
+    "cook_time": 28,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_074",
+    "title": "Tofu and Kale Bowl with Sweet Potato",
+    "description": "A delicious and healthy high protein meal featuring tofu and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 418,
+    "protein": 39,
+    "carbs": 64,
+    "fat": 24,
+    "prep_time": 24,
+    "cook_time": 29,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_075",
+    "title": "Tofu and Carrots Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy vegan, vegetarian meal featuring tofu and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 425,
+    "protein": 15,
+    "carbs": 65,
+    "fat": 25,
+    "prep_time": 25,
+    "cook_time": 30,
+    "difficulty": "medium",
+    "diet_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_076",
+    "title": "Lentils and Cherry Tomatoes Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy high protein meal featuring lentils and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 432,
+    "protein": 41,
+    "carbs": 66,
+    "fat": 26,
+    "prep_time": 26,
+    "cook_time": 31,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_077",
+    "title": "Ground Turkey and Broccoli Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy high protein meal featuring ground turkey and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Ground Turkey",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 439,
+    "protein": 42,
+    "carbs": 67,
+    "fat": 27,
+    "prep_time": 27,
+    "cook_time": 32,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_078",
+    "title": "Eggs and Spinach Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy keto, high protein meal featuring eggs and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Eggs",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 446,
+    "protein": 43,
+    "carbs": 13,
+    "fat": 28,
+    "prep_time": 28,
+    "cook_time": 33,
+    "difficulty": "easy",
+    "diet_tags": [
+      "keto",
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_079",
+    "title": "Greek Yogurt and Bell Peppers Bowl with Quinoa",
+    "description": "A delicious and healthy high protein meal featuring greek yogurt and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Greek Yogurt",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 453,
+    "protein": 44,
+    "carbs": 69,
+    "fat": 29,
+    "prep_time": 29,
+    "cook_time": 34,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_080",
+    "title": "Lentils and Asparagus Bowl with Sweet Potato",
+    "description": "A delicious and healthy vegan, vegetarian meal featuring lentils and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 460,
+    "protein": 20,
+    "carbs": 30,
+    "fat": 10,
+    "prep_time": 10,
+    "cook_time": 35,
+    "difficulty": "easy",
+    "diet_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_081",
+    "title": "Salmon and Kale Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy high protein meal featuring salmon and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Salmon",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 467,
+    "protein": 46,
+    "carbs": 31,
+    "fat": 11,
+    "prep_time": 11,
+    "cook_time": 36,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_082",
+    "title": "Tofu and Carrots Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy high protein meal featuring tofu and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 474,
+    "protein": 47,
+    "carbs": 32,
+    "fat": 12,
+    "prep_time": 12,
+    "cook_time": 37,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_083",
+    "title": "Black Beans and Cherry Tomatoes Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy high protein meal featuring black beans and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 481,
+    "protein": 48,
+    "carbs": 33,
+    "fat": 13,
+    "prep_time": 13,
+    "cook_time": 38,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_084",
+    "title": "Lentils and Broccoli Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy keto, high protein meal featuring lentils and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 488,
+    "protein": 49,
+    "carbs": 9,
+    "fat": 14,
+    "prep_time": 14,
+    "cook_time": 39,
+    "difficulty": "easy",
+    "diet_tags": [
+      "keto",
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_085",
+    "title": "Black Beans and Spinach Bowl with Quinoa",
+    "description": "A delicious and healthy vegan, vegetarian meal featuring black beans and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 495,
+    "protein": 25,
+    "carbs": 35,
+    "fat": 15,
+    "prep_time": 15,
+    "cook_time": 40,
+    "difficulty": "medium",
+    "diet_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_086",
+    "title": "Eggs and Bell Peppers Bowl with Sweet Potato",
+    "description": "A delicious and healthy high protein meal featuring eggs and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Eggs",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 502,
+    "protein": 51,
+    "carbs": 36,
+    "fat": 16,
+    "prep_time": 16,
+    "cook_time": 41,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_087",
+    "title": "Greek Yogurt and Asparagus Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy high protein meal featuring greek yogurt and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Greek Yogurt",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 509,
+    "protein": 52,
+    "carbs": 37,
+    "fat": 17,
+    "prep_time": 17,
+    "cook_time": 42,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_088",
+    "title": "Chicken Breast and Kale Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy high protein meal featuring chicken breast and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Chicken Breast",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 516,
+    "protein": 53,
+    "carbs": 38,
+    "fat": 18,
+    "prep_time": 18,
+    "cook_time": 43,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_089",
+    "title": "Salmon and Carrots Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy high protein meal featuring salmon and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Salmon",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 523,
+    "protein": 54,
+    "carbs": 39,
+    "fat": 19,
+    "prep_time": 19,
+    "cook_time": 44,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_090",
+    "title": "Tofu and Cherry Tomatoes Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy vegan, vegetarian, keto meal featuring tofu and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 530,
+    "protein": 15,
+    "carbs": 5,
+    "fat": 20,
+    "prep_time": 20,
+    "cook_time": 15,
+    "difficulty": "easy",
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "keto"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_091",
+    "title": "Black Beans and Broccoli Bowl with Quinoa",
+    "description": "A delicious and healthy  meal featuring black beans and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 537,
+    "protein": 26,
+    "carbs": 41,
+    "fat": 21,
+    "prep_time": 21,
+    "cook_time": 16,
+    "difficulty": "medium",
+    "diet_tags": [
+      "general healthy eating"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_092",
+    "title": "Lentils and Spinach Bowl with Sweet Potato",
+    "description": "A delicious and healthy  meal featuring lentils and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 544,
+    "protein": 27,
+    "carbs": 42,
+    "fat": 22,
+    "prep_time": 22,
+    "cook_time": 17,
+    "difficulty": "easy",
+    "diet_tags": [
+      "general healthy eating"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_093",
+    "title": "Ground Turkey and Bell Peppers Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy  meal featuring ground turkey and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Ground Turkey",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 551,
+    "protein": 28,
+    "carbs": 43,
+    "fat": 23,
+    "prep_time": 23,
+    "cook_time": 18,
+    "difficulty": "medium",
+    "diet_tags": [
+      "general healthy eating"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_094",
+    "title": "Eggs and Asparagus Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy  meal featuring eggs and fresh asparagus.",
+    "ingredients_json": [
+      {
+        "name": "Eggs",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Asparagus",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 558,
+    "protein": 29,
+    "carbs": 44,
+    "fat": 24,
+    "prep_time": 24,
+    "cook_time": 19,
+    "difficulty": "easy",
+    "diet_tags": [
+      "general healthy eating"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_095",
+    "title": "Lentils and Kale Bowl with Cauliflower Rice",
+    "description": "A delicious and healthy vegan, vegetarian meal featuring lentils and fresh kale.",
+    "ingredients_json": [
+      {
+        "name": "Lentils",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Cauliflower Rice",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Kale",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 565,
+    "protein": 20,
+    "carbs": 45,
+    "fat": 25,
+    "prep_time": 25,
+    "cook_time": 20,
+    "difficulty": "medium",
+    "diet_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  },
+  {
+    "id": "rec_096",
+    "title": "Chicken Breast and Carrots Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy keto, high protein meal featuring chicken breast and fresh carrots.",
+    "ingredients_json": [
+      {
+        "name": "Chicken Breast",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 572,
+    "protein": 31,
+    "carbs": 11,
+    "fat": 26,
+    "prep_time": 26,
+    "cook_time": 21,
+    "difficulty": "easy",
+    "diet_tags": [
+      "keto",
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 4.5
+  },
+  {
+    "id": "rec_097",
+    "title": "Salmon and Cherry Tomatoes Bowl with Quinoa",
+    "description": "A delicious and healthy high protein meal featuring salmon and fresh cherry tomatoes.",
+    "ingredients_json": [
+      {
+        "name": "Salmon",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 2,
+    "calories": 579,
+    "protein": 32,
+    "carbs": 47,
+    "fat": 27,
+    "prep_time": 27,
+    "cook_time": 22,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 5.5
+  },
+  {
+    "id": "rec_098",
+    "title": "Tofu and Broccoli Bowl with Sweet Potato",
+    "description": "A delicious and healthy high protein meal featuring tofu and fresh broccoli.",
+    "ingredients_json": [
+      {
+        "name": "Tofu",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sweet Potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 3,
+    "calories": 586,
+    "protein": 33,
+    "carbs": 48,
+    "fat": 28,
+    "prep_time": 28,
+    "cook_time": 23,
+    "difficulty": "easy",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 6.5
+  },
+  {
+    "id": "rec_099",
+    "title": "Black Beans and Spinach Bowl with Whole Wheat Pasta",
+    "description": "A delicious and healthy high protein meal featuring black beans and fresh spinach.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Whole Wheat Pasta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 4,
+    "calories": 593,
+    "protein": 34,
+    "carbs": 49,
+    "fat": 29,
+    "prep_time": 29,
+    "cook_time": 24,
+    "difficulty": "medium",
+    "diet_tags": [
+      "high protein"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 7.5
+  },
+  {
+    "id": "rec_100",
+    "title": "Black Beans and Bell Peppers Bowl with Zucchini Noodles",
+    "description": "A delicious and healthy vegan, vegetarian meal featuring black beans and fresh bell peppers.",
+    "ingredients_json": [
+      {
+        "name": "Black Beans",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Zucchini Noodles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": 15,
+        "unit": "g"
+      }
+    ],
+    "servings": 1,
+    "calories": 600,
+    "protein": 25,
+    "carbs": 50,
+    "fat": 10,
+    "prep_time": 10,
+    "cook_time": 25,
+    "difficulty": "easy",
+    "diet_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergen_tags": [],
+    "estimated_cost": 3.5
+  }
+]

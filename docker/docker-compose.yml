@@ -1,0 +1,71 @@
+version: "3.9"
+
+# ============================================
+# NutriCon AI — Docker Compose
+# ============================================
+# Usage:
+#   docker compose up --build        (development)
+#   docker compose -f docker-compose.yml up -d  (detached)
+
+services:
+  # ── Backend (FastAPI + Uvicorn) ───────────
+  backend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.backend
+    container_name: nutricon-backend
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8000}:8000"
+    environment:
+      - APP_ENV=${APP_ENV:-production}
+      - APP_DEBUG=${APP_DEBUG:-false}
+      - APP_PORT=8000
+      - APP_HOST=0.0.0.0
+      - SECRET_KEY=${SECRET_KEY:-change-me-in-production}
+      - DATABASE_URL=sqlite:///./data/nutricon.db
+      - LLM_PROVIDER=${LLM_PROVIDER:-cerebras}
+      - CEREBRAS_API_KEY=${CEREBRAS_API_KEY}
+      - CEREBRAS_MODEL=${CEREBRAS_MODEL:-llama-4-scout-17b-16e-instruct}
+      - CEREBRAS_BASE_URL=${CEREBRAS_BASE_URL:-https://api.cerebras.ai/v1}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - OPENAI_BASE_URL=${OPENAI_BASE_URL:-https://api.openai.com/v1}
+      - OPENAI_MODEL=${OPENAI_MODEL:-gpt-4o-mini}
+      - LOCAL_MODEL_URL=${LOCAL_MODEL_URL:-}
+      - LOCAL_MODEL_NAME=${LOCAL_MODEL_NAME:-}
+      - FRONTEND_URL=http://frontend:80
+      - CORS_ORIGINS=http://localhost:5173,http://localhost:3000,http://localhost:8080,http://frontend:80
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - CACHE_TTL=${CACHE_TTL:-3600}
+      - CACHE_MAX_SIZE=${CACHE_MAX_SIZE:-1000}
+    volumes:
+      - nutricon-data:/app/data
+    networks:
+      - nutricon-net
+
+  # ── Frontend (Vite → nginx) ──────────────
+  frontend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.frontend
+    container_name: nutricon-frontend
+    restart: unless-stopped
+    ports:
+      - "${FRONTEND_PORT:-8080}:80"
+    environment:
+      - VITE_API_URL=http://backend:8000
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - nutricon-net
+
+volumes:
+  nutricon-data:
+    driver: local
+    name: nutricon-data
+
+networks:
+  nutricon-net:
+    driver: bridge
+    name: nutricon-net
